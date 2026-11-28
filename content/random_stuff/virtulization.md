@@ -1,6 +1,7 @@
 ---
 date: '2025-06-04'
 tags:
+- devops
 - random_stuff
 title: What is Virtualization
 ---

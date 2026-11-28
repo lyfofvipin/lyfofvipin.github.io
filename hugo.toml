@@ -15,6 +15,7 @@ theme = "pidev"
   containers = "/:contentbasename/"
   meetups = "/:contentbasename/"
   random_stuff = "/:contentbasename/"
+  devops = "/:contentbasename/"
 
 [params]
   description = "Let's Do it!"
@@ -78,3 +79,7 @@ theme = "pidev"
     name = "About"
     url = "/about/"
     weight = 8
+  [[menu.main]]
+    name = "DevOps"
+    url = "/devops/"
+    weight = 9
