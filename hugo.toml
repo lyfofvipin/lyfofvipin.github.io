@@ -83,3 +83,8 @@ theme = "pidev"
     name = "DevOps"
     url = "/devops/"
     weight = 9
+  [[menu.main]]
+    name = "Django"
+    url = "/django/"
+    weight = 10
+
