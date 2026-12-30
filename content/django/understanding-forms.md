@@ -93,7 +93,26 @@ class CourseForm(forms.ModelForm):
 
 Calling `form.save()` after `is_valid()` stores the data in the database.
 
-## 6. Practical Assignment
+## 6. Different Ways to Show a Form
+
+| Code | Output |
+| --- | --- |
+| `{{ form.as_p }}` | Fields inside paragraphs |
+| `{{ form.as_table }}` | Fields as table rows (add the `<table>` tag yourself) |
+| `{{ form.as_ul }}` | Fields as list items (add the `<ul>` tag yourself) |
+| `{{ form.name }}` | Only the `name` field |
+
+## 7. Using All Model Fields
+
+```python
+class Meta:
+    model = Course
+    fields = "__all__"
+```
+
+This includes every editable field. Listing the fields is safer, because a field added to the model later does not appear in the form by accident.
+
+## 8. Practical Assignment
 
 1. Create a contact form.
 2. Show it on a page.
